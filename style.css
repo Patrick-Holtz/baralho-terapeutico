@@ -1,0 +1,199 @@
+/*
+O CSS serve para definir a aparência da página.
+
+Ele responde perguntas como:
+
+- Qual será a cor do fundo?
+- Qual fonte será usada?
+- Qual tamanho das imagens?
+- Onde os elementos ficarão?
+*/
+
+
+/*
+body representa toda a página visível.
+
+Tudo que está entre <body> e </body> no HTML
+receberá essas configurações, a menos que alguma
+regra mais específica diga o contrário.
+*/
+body{
+
+    background:#eeeeee;
+    /*
+    background = cor de fundo.
+
+    #eeeeee é um código hexadecimal de cor.
+
+    Nesse caso é um cinza bem claro.
+
+    Você pode trocar por:
+    white
+    black
+    red
+    blue
+    #00ff00
+    */
+
+    font-family:Arial;
+    /*
+    font-family = família da fonte.
+
+    Diz ao navegador qual fonte usar.
+
+    Aqui escolhemos Arial.
+
+    Poderia ser:
+    Verdana
+    Calibri
+    Times New Roman
+    */
+
+    text-align:center;
+    /*
+    text-align = alinhamento do conteúdo.
+
+    center = centralizado
+
+    Sem essa linha tudo ficaria
+    alinhado à esquerda.
+    */
+
+}
+
+img{
+
+    width:350px;
+    /*
+    width = largura.
+
+    Toda imagem (<img>) terá
+    350 pixels de largura.
+
+    A altura é calculada automaticamente,
+    então a imagem não fica deformada.
+    */
+
+    border-radius:15px;
+    /*
+    border-radius = arredondamento dos cantos.
+
+    0px = cantos retos
+
+    15px = cantos levemente arredondados
+
+    Quanto maior o número,
+    mais arredondados ficam.
+    */
+
+    box-shadow:0 0 20px rgba(0,0,0,.3);
+    /*
+    box-shadow = sombra da caixa.
+
+    A ordem dos valores é:
+
+    0   -> deslocamento horizontal
+
+    0   -> deslocamento vertical
+
+    20px -> quanto a sombra fica desfocada
+
+    rgba(...) -> cor da sombra
+
+    rgba significa:
+
+    Red (vermelho)
+    Green (verde)
+    Blue (azul)
+    Alpha (transparência)
+
+    rgba(0,0,0,.3)
+
+    significa:
+    preto com 30% de transparência.
+    */
+
+}
+button{
+
+    background:#4CAF50;
+
+    color:white;
+
+    border:none;
+
+    padding:15px 25px;
+
+    border-radius:10px;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+}
+button:hover{
+
+    background:#45a049;
+
+}
+
+@keyframes embaralhar {
+    /*
+    Criamos uma animação chamada "embaralhar".
+    
+    Ela será composta por vários momentos.
+    */
+    
+        0%{
+            transform:rotate(0deg);
+        }
+        /*
+        A animação começa sem girar.
+        */
+    
+        25%{
+            transform:rotate(-10deg);
+        }
+        /*
+        Depois gira 10 graus para a esquerda.
+        */
+    
+        50%{
+            transform:rotate(10deg);
+        }
+        /*
+        Agora gira para a direita.
+        */
+    
+        75%{
+            transform:rotate(-10deg);
+        }
+        /*
+        Volta para a esquerda.
+        */
+    
+        100%{
+            transform:rotate(0deg);
+        }
+        /*
+        Termina na posição original.
+        */
+    
+    }
+    
+    
+    .embaralhando{
+    
+        animation:embaralhar .5s;
+    
+    }
+    /*
+    Esta classe aplica a animação.
+    
+    Quando um elemento possuir
+    
+    class="embaralhando"
+    
+    ele executará a animação durante
+    0,5 segundos.
+    */

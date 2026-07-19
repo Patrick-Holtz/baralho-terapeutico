@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<!--
+Informa ao navegador que este documento usa HTML5.
+Sempre fica na primeira linha.
+-->
+
+<html lang="pt-BR">
+<!--
+Tudo que pertence à página fica dentro da tag <html>.
+
+lang="pt-BR" informa que o idioma principal da página é português do Brasil.
+Isso ajuda navegadores, leitores de tela e mecanismos de busca.
+-->
+
+<head>
+    <!--
+    A seção <head> contém informações SOBRE a página.
+    Ela não aparece visualmente para o usuário.
+    -->
+
+    <meta charset="UTF-8">
+    <!--
+    Define a codificação dos caracteres.
+
+    Sem isso, letras como:
+    ç
+    ã
+    é
+
+    podem aparecer quebradas.
+    -->
+
+    <title>Baralho das Emoções</title>
+    <!--
+    Este é o nome que aparece na aba do navegador.
+    -->
+
+    <link rel="stylesheet" href="style.css">
+    <!--
+    Aqui estamos dizendo:
+
+    "Use também o arquivo style.css."
+
+    O HTML cria a estrutura.
+    O CSS deixa bonito.
+    -->
+
+</head>
+
+<body>
+<!--
+Tudo que está dentro do body aparece para o usuário.
+-->
+
+<h1>🃏 Baralho das Emoções</h1>
+
+<!--
+<h1> significa "Heading 1"
+
+É o maior título da página.
+-->
+
+<p id="contador"></p>
+
+<!--
+<p> significa Parágrafo.
+
+id="contador" cria um identificador único.
+
+Mais tarde o JavaScript procura esse elemento usando:
+
+document.getElementById("contador")
+
+e troca o texto dele.
+-->
+
+<button onclick="embaralhar()">
+Embaralhar
+</button>
+
+<!--
+Cria um botão.
+
+onclick significa:
+
+"Quando clicar..."
+
+execute a função
+
+embaralhar()
+
+Essa função está no arquivo script.js.
+-->
+
+<button onclick="sortear()">
+Sortear Carta
+</button>
+
+<!--
+Outro botão.
+
+Quando clicado executa:
+
+sortear()
+-->
+
+<br><br>
+
+<!--
+<br> quebra uma linha.
+
+Aqui usamos duas para criar um espaço.
+-->
+
+<img id="carta" src="">
+
+<!--
+<img> mostra uma imagem.
+
+src="" significa:
+
+"a imagem ainda não existe"
+
+Depois o JavaScript faz algo parecido com:
+
+document.getElementById("carta").src =
+"cartas/carta_12.png";
+
+Aí a imagem aparece.
+-->
+
+<script src="script.js"></script>
+
+<!--
+Importa o JavaScript.
+
+Sem essa linha, os botões não fariam nada.
+
+O navegador lê esse arquivo e cria as funções:
+
+embaralhar()
+
+sortear()
+
+criarBaralho()
+
+etc.
+-->
+
+</body>
+
+</html>
