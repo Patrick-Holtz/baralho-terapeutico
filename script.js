@@ -216,6 +216,10 @@ Retira uma carta do baralho.
     */
 }
 
+document.getElementById("reiniciar").addEventListener("click", function() {
+    location.reload();
+});
+
 function atualizar(){
 /*
 Atualiza o texto da página.
